@@ -1,9 +1,0 @@
-body{margin:0 auto;max-width:640px;padding:16px;background:#f2f5f4;color:#17302b;font:15px/1.5 system-ui,"Noto Sans Thai",sans-serif}
-button,input,select,textarea{font:inherit;color:inherit;background:#fff;border:1px solid #c9d8d3;border-radius:8px;padding:8px 10px;min-width:0}
-button{cursor:pointer}button.main{background:#0f766e;color:#fff;border-color:#0f766e;font-weight:600}
-.card{background:#fff;border-radius:12px;padding:12px;margin:10px 0}
-.bar{display:flex;justify-content:space-between;align-items:center}
-.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center}
-.grid button{height:50px;padding:2px}.grid .has{background:#ffd98a}.grid .sel{border:3px solid #0f766e}
-.row{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}.row>*{flex:1 1 130px}
-.mute{color:#5b746d;font-size:.85rem}.err{color:#b42318;font-weight:600}
